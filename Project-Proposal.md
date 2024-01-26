@@ -1,4 +1,3 @@
-# Project Proposal
 ### Project Overview
 Our team wanted to build something fun that would be within the range of our collective skill sets and interests. Therefore, we decided to build a 2D Top-Down Roguelike Dungeon Crawler in which players play through levels with the goal of seeing how far they can get each run. Enemies will get progressively harder as the levels go, but the player will get progressively stronger as they slay enemies. 
 
