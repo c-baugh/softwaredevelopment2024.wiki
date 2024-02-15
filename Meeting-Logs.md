@@ -1,3 +1,16 @@
+## Meeting Log 2/15/24
+Duration: 30 min
+
+Absent: No One :)
+	   
+
+Meeting Summary 
+- What have you done? 
+Worked on deciding which Releases and Sprints User Stories will be in
+Worked on putting User Stories on GitHub
+
+
+-----------------------------------------------------------
 ## Meeting Log 1/30/24
 Duration: 20 min
 
